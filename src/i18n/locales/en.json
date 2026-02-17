@@ -1,0 +1,293 @@
+{
+  "nav": {
+    "home": "Home",
+    "packages": "Packages",
+    "howWeWork": "How We Work",
+    "portfolio": "Portfolio",
+    "contact": "Contact Us",
+    "bookConsultation": "Book Free Consultation"
+  },
+  "hero": {
+    "headline": "Transform Your Business from Traditional to Digital",
+    "subheadline": "We build a professional digital presence that attracts customers and drives sales — from visual identity to advertising campaign management.",
+    "ctaButton": "Book Free Consultation"
+  },
+  "segments": {
+    "title": "Who Do We Serve?",
+    "subtitle": "Tailored solutions for different types of businesses",
+    "entrepreneurs": {
+      "title": "Entrepreneurs",
+      "description": "Start your project from scratch with a professional digital foundation"
+    },
+    "existingStores": {
+      "title": "Existing Stores",
+      "description": "Transform your traditional store into an attractive digital destination"
+    },
+    "b2b": {
+      "title": "B2B Companies",
+      "description": "Comprehensive solutions for companies and organizations"
+    }
+  },
+  "about": {
+    "label": "About Us",
+    "title": "We are Shift X — We Build Your Digital Home",
+    "description": "A specialized team in transforming traditional businesses into powerful digital brands. We start by understanding your business, design your identity, build your website, and manage your advertising campaigns — all in a professional manner that ensures real results."
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Integrated solutions to build your digital presence",
+    "branding": {
+      "title": "Complete Visual Identity",
+      "description": "Logo, colors, fonts, and a professional identity that reflects your business."
+    },
+    "website": {
+      "title": "Professional Website",
+      "description": "A modern, fast website designed to convert visitors into customers."
+    },
+    "ads": {
+      "title": "Ad Campaign Management",
+      "description": "Sponsored campaigns on Google and Meta to increase sales."
+    }
+  },
+  "packages": {
+    "title": "Our Packages",
+    "subtitle": "Choose the package that suits your business needs",
+    "mostRequested": "Most Requested",
+    "basic": {
+      "name": "Basic Package",
+      "price": "4,999",
+      "period": "SAR / one-time",
+      "description": "Visual Identity + Website",
+      "features": [
+        "Professional logo design",
+        "Complete visual identity",
+        "5-page website",
+        "Responsive design for all devices",
+        "1 month technical support"
+      ],
+      "cta": "Choose Package"
+    },
+    "complete": {
+      "name": "Complete Package",
+      "price": "9,999",
+      "period": "SAR / one-time",
+      "description": "Identity + Website + Ad Campaigns",
+      "features": [
+        "Everything in Basic Package",
+        "Google Ads management",
+        "Meta Ads management",
+        "Monthly performance reports",
+        "3 months technical support"
+      ],
+      "cta": "Choose Package"
+    },
+    "advanced": {
+      "name": "Advanced Package",
+      "price": "14,999",
+      "period": "SAR / month",
+      "description": "Everything + Monthly Management",
+      "features": [
+        "Everything in Complete Package",
+        "Full monthly management",
+        "Continuous website updates",
+        "Continuous campaign optimization",
+        "24/7 technical support"
+      ],
+      "cta": "Choose Package"
+    },
+    "firstMonthDiscount": "50% off first month",
+    "comparePackages": "Compare Packages"
+  },
+  "comparison": {
+    "title": "Compare Packages",
+    "subtitle": "Choose the package that suits your business needs",
+    "segments": {
+      "entrepreneurs": "Entrepreneurs",
+      "existingStores": "Existing Stores",
+      "b2b": "B2B Companies"
+    },
+    "features": {
+      "branding": "Visual Identity",
+      "website": "Website",
+      "googleAds": "Google Ads",
+      "metaAds": "Meta Ads",
+      "monthlyManagement": "Monthly Management",
+      "support": "Technical Support"
+    },
+    "included": "Included",
+    "notIncluded": "Not Included",
+    "partial": "Partial"
+  },
+  "process": {
+    "title": "How We Work?",
+    "subtitle": "Clear steps for your digital transformation",
+    "steps": {
+      "1": {
+        "title": "We Understand Your Business",
+        "description": "We start by studying your business, target audience, and goals."
+      },
+      "2": {
+        "title": "We Design Your Solutions",
+        "description": "We design the identity and website based on your specific needs."
+      },
+      "3": {
+        "title": "We Execute Professionally",
+        "description": "We build the website and prepare the advertising campaigns."
+      },
+      "4": {
+        "title": "We Launch & Monitor",
+        "description": "We launch your project and monitor performance to ensure results."
+      }
+    }
+  },
+  "portfolio": {
+    "title": "Our Work",
+    "subtitle": "Samples of our successful projects",
+    "projects": {
+      "1": {
+        "title": "Project 1",
+        "description": "Visual Identity + Website"
+      },
+      "2": {
+        "title": "Project 2",
+        "description": "Integrated Ad Campaign"
+      },
+      "3": {
+        "title": "Project 3",
+        "description": "Complete Digital Transformation"
+      }
+    }
+  },
+  "contact": {
+    "title": "Let's Start Your Digital Project",
+    "subtitle": "Book your free consultation now, and let's discuss how we can help you achieve your goals.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "phone": "Phone Number",
+      "businessType": "Business Type",
+      "city": "City",
+      "package": "Interested Package",
+      "message": "Your Message",
+      "submit": "Send",
+      "selectPackage": "Select Package",
+      "selectCity": "Select City"
+    },
+    "info": {
+      "phone": "Phone",
+      "email": "Email",
+      "whatsapp": "WhatsApp"
+    }
+  },
+  "whatsapp": {
+    "message": "Hello, I am interested in the {package} for my {businessType} business in {city}. I would like to know more details and schedule a start date."
+  },
+  "footer": {
+    "rights": "© 2025 Shift X. All rights reserved.",
+    "links": {
+      "terms": "Terms & Conditions",
+      "privacy": "Privacy Policy",
+      "refund": "Refund Policy",
+      "sla": "Service Level Agreement"
+    }
+  },
+  "policies": {
+    "terms": {
+      "title": "Terms & Conditions",
+      "lastUpdated": "Last Updated: January 2025",
+      "sections": {
+        "scope": {
+          "title": "Service Scope",
+          "content": "Shift X provides digital transformation services including visual identity, website development, and advertising campaign management. The specific scope of work is defined in the signed quote between both parties."
+        },
+        "deliverables": {
+          "title": "Deliverables",
+          "content": "All deliverables are provided according to the agreed timeline. Deliverables include source files, full ownership rights of designs, and access to control panels."
+        },
+        "timelines": {
+          "title": "Timelines",
+          "content": "The timeline starts from the contract signing date and receipt of the first payment. Any delay in providing required information from the client extends the timeline accordingly."
+        },
+        "payments": {
+          "title": "Payments & Milestones",
+          "content": "Payments are divided across project phases: 50% at start, 25% upon design approval, and 25% at final delivery."
+        },
+        "revisions": {
+          "title": "Revision Policy",
+          "content": "Each phase includes two free revisions. Additional revisions are subject to extra fees based on complexity. Substantial changes after final approval require a new quote."
+        }
+      }
+    },
+    "privacy": {
+      "title": "Privacy Policy",
+      "lastUpdated": "Last Updated: January 2025",
+      "sections": {
+        "collection": {
+          "title": "Information Collection",
+          "content": "We only collect necessary information to provide our services, including name, email, phone number, and business information."
+        },
+        "usage": {
+          "title": "Information Usage",
+          "content": "Information is used to provide requested services, communicate with clients, and improve user experience. We do not share information with third parties without explicit consent."
+        },
+        "protection": {
+          "title": "Data Protection",
+          "content": "We use advanced security measures to protect our clients' data. Data is stored on secure servers with full encryption."
+        },
+        "retention": {
+          "title": "Data Retention",
+          "content": "We retain data for as long as necessary to provide services and comply with legal obligations. Clients can request deletion of their data at any time."
+        }
+      }
+    },
+    "refund": {
+      "title": "Refund Policy",
+      "lastUpdated": "Last Updated: January 2025",
+      "sections": {
+        "general": {
+          "title": "General Policy",
+          "content": "We are committed to achieving client satisfaction. Refunds can be requested under the following conditions."
+        },
+        "conditions": {
+          "title": "Refund Conditions",
+          "content": "Full refund within 7 days of project start if work has not begun. 50% refund if work has started but no phase is completed. No refund after design approval or website launch."
+        },
+        "process": {
+          "title": "Refund Process",
+          "content": "Refund requests are processed within 5-10 business days. Deposit is made to the original payment method."
+        }
+      }
+    },
+    "sla": {
+      "title": "Service Level Agreement",
+      "lastUpdated": "Last Updated: January 2025",
+      "sections": {
+        "availability": {
+          "title": "Service Availability",
+          "content": "We guarantee 99.9% website availability monthly. Downtime is calculated from the moment of official reporting."
+        },
+        "support": {
+          "title": "Technical Support",
+          "content": "Technical support available Sunday to Thursday, 9 AM to 6 PM. Response time for critical issues: 4 hours."
+        },
+        "maintenance": {
+          "title": "Monthly Maintenance",
+          "content": "Monthly packages include security updates, weekly backups, and content updates for up to 5 pages monthly."
+        },
+        "performance": {
+          "title": "Campaign Performance",
+          "content": "We guarantee best practices in campaign management, but do not guarantee specific results as performance depends on market factors and competition."
+        }
+      }
+    }
+  },
+  "cities": {
+    "riyadh": "Riyadh",
+    "jeddah": "Jeddah",
+    "dammam": "Dammam",
+    "khobar": "Khobar",
+    "makkah": "Makkah",
+    "madinah": "Madinah",
+    "other": "Other City"
+  }
+}

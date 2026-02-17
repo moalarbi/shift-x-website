@@ -1,0 +1,142 @@
+/* App-specific styles */
+
+/* Smooth scroll behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection color */
+::selection {
+  background-color: rgba(0, 225, 183, 0.3);
+  color: white;
+}
+
+/* Focus styles */
+*:focus-visible {
+  outline: 2px solid #00e1b7;
+  outline-offset: 2px;
+}
+
+/* Image loading placeholder */
+img {
+  background-color: #1a1a1a;
+}
+
+/* Prevent text selection on interactive elements */
+button,
+a {
+  user-select: none;
+}
+
+/* Custom scrollbar for webkit browsers */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #2d2d2d;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #404040;
+}
+
+/* RTL specific adjustments */
+[dir="rtl"] .timeline-line {
+  right: 2rem;
+  left: auto;
+}
+
+[dir="ltr"] .timeline-line {
+  left: 2rem;
+  right: auto;
+}
+
+/* Animation utilities */
+.animate-in {
+  animation: fade-in-up 0.6s ease-out forwards;
+}
+
+/* Glass card hover enhancement */
+.glass-card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+/* Button press effect */
+.glass-btn-primary:active,
+.glass-btn-secondary:active {
+  transform: scale(0.98);
+}
+
+/* Input focus animation */
+.input-glass {
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Portfolio card enhancements */
+.portfolio-card {
+  cursor: grab;
+}
+
+.portfolio-card:active {
+  cursor: grabbing;
+}
+
+/* Mobile touch improvements */
+@media (hover: none) {
+  .glass-card:hover {
+    transform: none;
+  }
+  
+  .package-card:hover {
+    transform: none;
+  }
+}
+
+/* Reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .glass-card {
+    border-width: 2px;
+  }
+  
+  .text-white\/60,
+  .text-white\/70 {
+    color: rgba(255, 255, 255, 0.9);
+  }
+}
+
+/* Print styles */
+@media print {
+  .whatsapp-btn,
+  nav,
+  footer {
+    display: none !important;
+  }
+  
+  .glass-card {
+    background: white;
+    color: black;
+    border: 1px solid #ccc;
+  }
+}
