@@ -88,7 +88,7 @@ const Segments = ({ currentLang, onSegmentSelect }: SegmentsProps) => {
         {/* Segment Cards */}
         <div
           ref={cardsRef}
-          className="grid md:grid-cols-3 gap-6 lg:gap-8"
+          className="flex flex-col md:grid md:grid-cols-3 gap-5 md:gap-6 lg:gap-8"
         >
           {segments.map((segment) => {
             const Icon = segment.icon;
@@ -96,23 +96,23 @@ const Segments = ({ currentLang, onSegmentSelect }: SegmentsProps) => {
               <button
                 key={segment.id}
                 onClick={() => onSegmentSelect?.(segment.id)}
-                className="segment-card glass-card p-8 text-left group hover:border-cyan/50 transition-all duration-300 w-full"
+                className="segment-card glass-card p-6 md:p-8 text-left group hover:border-cyan/50 transition-all duration-300 w-full"
               >
                 {/* Icon */}
-                <div className="w-16 h-16 rounded-2xl bg-cyan/10 flex items-center justify-center mb-6 group-hover:bg-cyan/20 transition-colors">
-                  <Icon className="w-8 h-8 text-cyan" />
+                <div className="w-14 h-14 md:w-16 md:h-16 rounded-2xl bg-cyan/10 flex items-center justify-center mb-4 md:mb-6 group-hover:bg-cyan/20 transition-colors">
+                  <Icon className="w-7 h-7 md:w-8 md:h-8 text-cyan" />
                 </div>
 
                 {/* Content */}
-                <h3 className="text-xl font-bold text-white mb-3 group-hover:text-cyan transition-colors">
+                <h3 className="text-lg md:text-xl font-bold text-white mb-2 md:mb-3 group-hover:text-cyan transition-colors">
                   {segment.title}
                 </h3>
-                <p className="text-white/60 leading-relaxed">
+                <p className="text-white/60 text-sm md:text-base leading-relaxed">
                   {segment.description}
                 </p>
 
                 {/* Hover Indicator */}
-                <div className="mt-6 flex items-center gap-2 text-cyan opacity-0 group-hover:opacity-100 transition-opacity">
+                <div className="mt-4 md:mt-6 flex items-center gap-2 text-cyan opacity-100 md:opacity-0 group-hover:opacity-100 transition-opacity">
                   <span className="text-sm font-medium">
                     {currentLang === 'ar' ? 'اختر' : 'Select'}
                   </span>

@@ -98,9 +98,17 @@
     transform: translateY(-2px);
   }
   
-  /* Section Container */
+  /* Section Container - Enhanced padding for mobile */
   .section-container {
-    @apply w-full px-4 sm:px-6 lg:px-8 xl:px-12 2xl:px-20;
+    @apply w-full px-5 sm:px-6 lg:px-8 xl:px-12 2xl:px-20;
+  }
+  
+  /* Mobile-specific padding utility */
+  @media (max-width: 640px) {
+    .section-container {
+      padding-left: 1.25rem;
+      padding-right: 1.25rem;
+    }
   }
   
   /* Gradient Text */

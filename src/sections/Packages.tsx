@@ -122,13 +122,13 @@ const Packages = ({ currentLang, selectedSegment }: PackagesProps) => {
         {/* Package Cards */}
         <div
           ref={cardsRef}
-          className="grid md:grid-cols-3 gap-6 lg:gap-8 items-stretch"
+          className="flex flex-col md:grid md:grid-cols-3 gap-6 lg:gap-8 items-stretch"
         >
           {packages.map((pkg) => (
             <div
               key={pkg.id}
-              className={`package-card relative flex flex-col ${
-                pkg.featured ? 'featured md:scale-105 md:-my-4' : ''
+              className={`package-card relative flex flex-col w-full ${
+                pkg.featured ? 'featured md:scale-105 md:-my-4 order-first md:order-none' : ''
               }`}
             >
               {/* Featured Badge */}
